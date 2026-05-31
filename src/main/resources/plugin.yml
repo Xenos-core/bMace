@@ -1,0 +1,15 @@
+name: bMace
+version: 1.0.3
+main: me.macronis.bmace.BMacePlugin
+api-version: '1.21'
+author: Macronis
+description: Configurable mace limiter with delayed crafting and disabled Crafter support.
+commands:
+  bmace:
+    description: Admin commands for bMace.
+    usage: /bmace <reload|status|remove|clear>
+    permission: bmace.admin
+permissions:
+  bmace.admin:
+    description: Allows use of bMace admin commands.
+    default: op

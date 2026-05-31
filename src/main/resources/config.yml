@@ -1,0 +1,53 @@
+mace:
+  material: MACE
+  limit: 7
+  craft-time-minutes: 1
+
+crafter:
+  disabled: true
+
+database:
+  file: mace-database.yml
+
+tasks:
+  countdown-period-ticks: 20
+
+display:
+  item-offset-y: 1.0
+  hologram-offset-y: 1.75
+  hologram-see-through: true
+  hologram-lines:
+    - '<gold>Mace crafting started!'
+    - '<yellow><time>'
+
+broadcast:
+  enabled: true
+  sound:
+    enabled: true
+    name: minecraft:entity.wither.spawn
+    volume: 1.0
+    pitch: 1.0
+  effect:
+    enabled: true
+    type: minecraft:blindness
+    seconds: 3
+    amplifier: 0
+
+messages:
+  prefix: '<red>[bMace]</red>'
+  no-permission: '<prefix> <white>You do not have permission to use this command.'
+  crafter-disabled: '<prefix> <white>The Crafter block is disabled on this server.'
+  mace-limit-reached: '<prefix> <white>Only <yellow><limit></yellow> maces can be created on this server.'
+  player-mace-limit-reached: '<prefix> <white><yellow><player></yellow> already has a mace slot in the database.'
+  recipe-missing: '<prefix> <white>Put the mace recipe in the crafting grid first.'
+  heavy-core-obtained: '<white>This <yellow><player></yellow> Optain Heavy core !'
+  mace-craft-started: '<prefix> <white>Mace crafting started! It will finish in <yellow><time></yellow>.'
+  mace-craft-broadcast: '<prefix> <yellow><player></yellow> <white>started crafting a mace at <gold><world> <x> <y> <z></gold>!'
+  mace-craft-finished: '<prefix> <white>Your mace crafting finished and dropped at the crafting spot.'
+  command-usage: '<prefix> <white>Use <yellow>/bmace reload</yellow>, <yellow>/bmace status</yellow>, <yellow>/bmace remove [player]</yellow>, or <yellow>/bmace clear</yellow>.'
+  command-reload: '<prefix> <white>Config and mace database reloaded.'
+  command-status: '<prefix> <white>Mace slots: <yellow><total></yellow> total, <yellow><created></yellow> created, <yellow><pending></yellow> crafting.'
+  command-remove-usage: '<prefix> <white>Use <yellow>/bmace remove [player]</yellow>.'
+  command-remove-missing: '<prefix> <white>No mace slot was found for <yellow><player></yellow>.'
+  command-remove: '<prefix> <white>Removed <yellow><removed></yellow> mace slot(s) for <yellow><player></yellow>.'
+  command-clear: '<prefix> <white>Removed <yellow><removed></yellow> mace slot(s) from the database.'
